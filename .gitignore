@@ -1,0 +1,10 @@
+/build/
+/cmake-build-*/
+/sudoku.exe
+/sudoku
+*.obj
+*.o
+*.pdb
+.vs/
+CMakeCache.txt
+CMakeFiles/
